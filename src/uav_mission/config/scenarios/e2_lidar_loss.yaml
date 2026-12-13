@@ -1,0 +1,20 @@
+/**:
+  ros__parameters:
+    scenario: "e2_lidar_loss"
+    experiment:
+      studied_parameter: "none"
+      parameter_value: "-"
+      expected_outcome: "safe_abort"
+    topics:
+      scan: "/scan_gated"
+
+sensor_gate:
+  ros__parameters:
+    gate:
+      enabled: true
+      input_topic: "/scan"
+      output_topic: "/scan_gated"
+      message_type: "sensor_msgs/msg/LaserScan"
+      trigger: "on_leg"
+      trigger_leg: 1
+      trigger_distance: 1.0

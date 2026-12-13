@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+install/
+log/
+eeprom.bin
+mav*.parm
+mav.tlog*
+logs/
+terrain/

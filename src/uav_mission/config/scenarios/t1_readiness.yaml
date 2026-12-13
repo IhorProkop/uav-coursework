@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    scenario: "t1_readiness"
+    experiment:
+      studied_parameter: "none"
+      parameter_value: "-"
+    mission:
+      fly: false

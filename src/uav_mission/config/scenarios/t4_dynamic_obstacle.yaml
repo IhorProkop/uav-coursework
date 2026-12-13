@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    scenario: "t4_dynamic_obstacle"
+
+obstacle_injector:
+  ros__parameters:
+    obstacles:
+      enabled: true
+      name_prefix: "t4_dynamic"
+      x_world: [6.1]
+      y_world: [1.1]
+      size: [0.4, 0.4, 2.0]
+      trigger: "on_leg"
+      trigger_leg: 0
+      trigger_distance: 0.6

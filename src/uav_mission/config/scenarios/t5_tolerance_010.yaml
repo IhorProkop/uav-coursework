@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    scenario: "t5_tolerance_010"
+    experiment:
+      studied_parameter: "waypoint_tolerance"
+      parameter_value: "0.10"
+    mission:
+      waypoint_tolerance: 0.10

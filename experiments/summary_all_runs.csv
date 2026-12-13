@@ -1,0 +1,27 @@
+group,scenario,run_id,studied_parameter,parameter_value,success,waypoints_reached,planned_path_length_m,travelled_distance_m,planning_time_mean_ms,planning_time_max_ms,expanded_cells,replans,orthogonal_moves,diagonal_moves,turns,mission_duration_s,min_obstacle_distance_m,waypoint_error_mean_m,waypoint_error_max_m,final_state,expected_outcome,expectation_met,finish_reason
+nominal,t1_readiness,20261213_125352,none,-,True,0,0,0.0000,,,0,0,0,0,0,,,,,finished,mission_success,True,"readiness scenario completed, flight disabled"
+nominal,t2_route,20261213_125425,waypoint_tolerance,0.20,True,5,13.1074,12.7826,20.3532,27.4687,347,0,342,0,0,50.7910,1.1368,0.1026,0.1455,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t2_route,20261213_125557,waypoint_tolerance,0.20,True,5,13.1088,12.7625,21.3504,23.0553,347,0,342,0,0,50.7920,1.1332,0.1078,0.1533,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t2_route,20261213_125727,waypoint_tolerance,0.20,True,5,13.1165,12.7908,20.2398,22.7191,349,0,344,0,0,50.6950,1.1358,0.1074,0.1570,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t3_static_obstacle,20261213_125903,waypoint_tolerance,0.20,True,5,13.9660,13.6447,25.8942,51.4594,891,0,355,0,4,55.5940,0.7140,0.1257,0.1691,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t3_static_obstacle,20261213_130040,waypoint_tolerance,0.20,True,5,13.9869,13.7720,20.6371,24.1264,892,0,356,0,4,55.8900,0.7074,0.1073,0.1444,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t3_static_obstacle,20261213_130214,waypoint_tolerance,0.20,True,5,13.9671,13.7336,20.1542,24.7650,891,0,355,0,4,55.7900,0.7090,0.1152,0.1516,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t4_dynamic_obstacle,20261213_130354,waypoint_tolerance,0.20,True,5,13.1148,14.5131,18.8242,23.0797,521,1,344,0,0,59.7930,0.3064,0.0980,0.1485,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t4_dynamic_obstacle,20261213_130537,waypoint_tolerance,0.20,True,5,13.1248,13.5948,17.5755,25.5436,719,1,341,0,0,56.5920,0.7089,0.1042,0.1478,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t4_dynamic_obstacle,20261213_130716,waypoint_tolerance,0.20,True,5,13.1326,13.6173,19.5143,26.2813,622,1,342,0,0,56.3910,0.6945,0.1022,0.1434,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t4_dynamic_obstacle,20261213_130856,waypoint_tolerance,0.20,True,5,13.1177,13.6118,19.0738,22.6057,720,1,342,0,0,56.6910,0.7079,0.1002,0.1365,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_010,20261213_131031,waypoint_tolerance,0.10,True,5,13.0347,13.0070,21.4280,23.3149,345,0,340,0,0,53.1930,1.0985,0.0266,0.0383,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_010,20261213_131510,waypoint_tolerance,0.10,True,5,13.0317,13.0068,20.3392,26.7779,345,0,340,0,0,53.1910,1.0982,0.0279,0.0396,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_010,20261213_131952,waypoint_tolerance,0.10,True,5,13.0384,12.9754,19.6814,22.8397,346,0,341,0,0,53.0920,1.1120,0.0287,0.0417,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_020,20261213_131206,waypoint_tolerance,0.20,True,5,13.1046,12.7711,20.1223,23.3065,348,0,343,0,0,50.7960,1.1364,0.1027,0.1461,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_020,20261213_131650,waypoint_tolerance,0.20,True,5,13.1035,12.8173,22.7392,28.7853,347,0,342,0,0,51.1900,1.1366,0.1009,0.1471,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_020,20261213_132125,waypoint_tolerance,0.20,True,5,13.1289,12.8248,19.4008,24.3136,349,0,344,0,0,51.2930,1.1356,0.0998,0.1380,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_040,20261213_131338,waypoint_tolerance,0.40,True,5,13.3215,12.5079,18.9795,23.5749,349,0,344,0,0,48.8890,1.1371,0.2234,0.2773,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_040,20261213_131826,waypoint_tolerance,0.40,True,5,13.3239,12.4961,19.9330,25.9404,350,0,345,0,0,48.9920,1.1354,0.2258,0.2778,finished,mission_success,True,"all waypoints reached, landed"
+nominal,t5_tolerance_040,20261213_132255,waypoint_tolerance,0.40,True,5,13.3177,12.5026,19.3556,22.4330,348,0,343,0,0,48.7930,1.1372,0.2249,0.2793,finished,mission_success,True,"all waypoints reached, landed"
+emergency,e1_no_path,20261213_132426,none,-,False,0,4.8117,1.6458,11.5590,11.5590,121,0,120,0,0,26.8900,1.4991,,,failed,safe_abort,True,failsafe landing completed
+emergency,e1_no_path,20261213_132532,none,-,False,0,4.8116,1.6604,16.4061,16.4061,121,0,120,0,0,25.8900,1.4989,,,failed,safe_abort,True,failsafe landing completed
+emergency,e2_lidar_loss,20261213_132633,none,-,False,1,7.4371,6.6808,15.0171,15.5273,189,0,187,0,0,28.0940,1.1330,0.0936,0.0936,failed,safe_abort,True,failsafe landing completed
+emergency,e2_lidar_loss,20261213_132740,none,-,False,1,7.4352,6.6853,14.6454,15.6953,189,0,187,0,0,28.2910,1.1344,0.0916,0.0916,failed,safe_abort,True,failsafe landing completed
+emergency,e3_critical_distance,20261213_132847,none,-,False,0,4.8116,4.7736,16.5628,16.5628,121,0,120,0,0,22.6920,0.2335,,,failed,safe_abort,True,failsafe landing completed
+emergency,e3_critical_distance,20261213_132949,none,-,False,0,4.8118,4.7769,17.3021,17.3021,121,0,120,0,0,23.0930,0.2419,,,failed,safe_abort,True,failsafe landing completed

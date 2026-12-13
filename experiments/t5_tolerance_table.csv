@@ -1,0 +1,4 @@
+parameter_value,runs,success_runs,planned_path_length_m,travelled_distance_m,planning_time_mean_ms,expanded_cells,replans,mission_duration_s,min_obstacle_distance_m,waypoint_error_mean_m,waypoint_error_max_m
+0.10,3,3,13.0349,12.9964,20.4829,345.3333,0.0,53.1587,1.1029,0.0277,0.0399
+0.20,3,3,13.1123,12.8044,20.7541,348.0,0.0,51.093,1.1362,0.1011,0.1437
+0.40,3,3,13.321,12.5022,19.4227,349.0,0.0,48.8913,1.1365,0.2247,0.2781

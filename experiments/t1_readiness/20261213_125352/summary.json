@@ -1,0 +1,151 @@
+{
+  "scenario": "t1_readiness",
+  "run_id": "20261213_125352",
+  "started_at": "2026-12-13T12:53:52",
+  "studied_parameter": "none",
+  "parameter_value": "-",
+  "expected_outcome": "mission_success",
+  "expectation_met": true,
+  "final_state": "finished",
+  "finish_reason": "readiness scenario completed, flight disabled",
+  "note": "mission reached a terminal state",
+  "flight_performed": false,
+  "parameters": {
+    "route.code": "R03",
+    "route.offsets_x": [
+      4.6,
+      7.0,
+      8.2,
+      6.4,
+      4.6
+    ],
+    "route.offsets_y": [
+      1.4,
+      0.5,
+      -0.1,
+      -1.4,
+      -0.4
+    ],
+    "mission.waypoint_tolerance": 0.2,
+    "mission.flight_altitude": 1.5,
+    "planning.algorithm": "astar",
+    "planning.heuristic": "manhattan",
+    "planning.connectivity": 4,
+    "planning.heuristic_weight": 1.0,
+    "planning.safety_margin": 0.6,
+    "planning.smoothing": "until_stable",
+    "planning.tracking_allowance": 0.1,
+    "motion.speed_limit": 0.6,
+    "safety.stop_distance": 0.45,
+    "safety.critical_distance": 0.3,
+    "motion.lookahead_distance": 0.5,
+    "motion.corner_lookahead_distance": 0.15
+  },
+  "readiness": {
+    "autopilot status": true,
+    "autopilot pose": true,
+    "service prearm_check": true,
+    "service mode_switch": true,
+    "service arm_motors": true,
+    "service takeoff": true,
+    "topic odometry": true,
+    "topic scan": true,
+    "topic map": true,
+    "tf map->base_link": true
+  },
+  "start_map": [
+    0.013703687630886918,
+    -0.0053115000887131725
+  ],
+  "start_world": [
+    8.400000000304608,
+    1.8
+  ],
+  "targets_map": [
+    [
+      -4.586296312369113,
+      -1.405311500088713
+    ],
+    [
+      -6.986296312369113,
+      -0.5053115000887132
+    ],
+    [
+      -8.186296312369112,
+      0.09468849991128683
+    ],
+    [
+      -6.386296312369113,
+      1.3946884999112867
+    ],
+    [
+      -4.586296312369113,
+      0.39468849991128685
+    ]
+  ],
+  "metrics": {
+    "studied_parameter": "none",
+    "parameter_value": "-",
+    "planned_path_length_m": 0,
+    "travelled_distance_m": 0.0,
+    "planning_time_mean_ms": null,
+    "planning_time_max_ms": null,
+    "expanded_cells": 0,
+    "replans": 0,
+    "orthogonal_moves": 0,
+    "diagonal_moves": 0,
+    "turns": 0,
+    "mission_duration_s": null,
+    "min_obstacle_distance_m": null,
+    "waypoint_errors_m": [],
+    "waypoint_error_mean_m": null,
+    "waypoint_error_max_m": null,
+    "waypoints_reached": 0,
+    "success": true,
+    "finish_reason": "readiness scenario completed, flight disabled",
+    "plans": []
+  },
+  "waypoints": [],
+  "plans": [],
+  "obstacles": [],
+  "safety_stops": 0,
+  "safety_outcome": {
+    "fault_event": null,
+    "fault_at_s": null,
+    "path_blocked_at_s": null,
+    "no_path_at_s": null,
+    "no_path_reason": null,
+    "critical_at_s": 0.0,
+    "critical_reasons": [
+      "no fresh data: tf map->base_link"
+    ],
+    "failsafe_at_s": null,
+    "failsafe_reason": null,
+    "failed_at_s": null,
+    "landing_completed_at_s": null,
+    "fault_to_failsafe_s": null,
+    "margin_escapes": 0,
+    "min_escape_start_clearance_m": null
+  },
+  "velocity_commands": {
+    "stop_state": "finished",
+    "stop_state_entered_s": 13.801,
+    "commands_total": 0,
+    "commands_after_stop": 0,
+    "horizontal_commands_after_stop": 0,
+    "last_command_s": null,
+    "last_horizontal_command_s": null
+  },
+  "map": {
+    "image": "map.pgm",
+    "resolution": 0.05000000074505806,
+    "origin": [
+      -9.600000000000001,
+      -3.0,
+      0.0
+    ],
+    "negate": 0,
+    "occupied_thresh": 0.65,
+    "free_thresh": 0.25
+  }
+}

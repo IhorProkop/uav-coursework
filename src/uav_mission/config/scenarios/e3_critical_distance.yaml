@@ -1,0 +1,20 @@
+/**:
+  ros__parameters:
+    scenario: "e3_critical_distance"
+    experiment:
+      studied_parameter: "none"
+      parameter_value: "-"
+      expected_outcome: "safe_abort"
+
+obstacle_injector:
+  ros__parameters:
+    obstacles:
+      enabled: true
+      name_prefix: "e3_pole"
+      x_world: [0.22]
+      y_world: [0.0]
+      size: [0.04, 0.04, 2.0]
+      trigger: "on_hold"
+      trigger_leg: 0
+      trigger_distance: 0.0
+      placement: "relative_to_drone"

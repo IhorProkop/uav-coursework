@@ -1,0 +1,19 @@
+/**:
+  ros__parameters:
+    scenario: "e1_no_path"
+    experiment:
+      studied_parameter: "none"
+      parameter_value: "-"
+      expected_outcome: "safe_abort"
+
+obstacle_injector:
+  ros__parameters:
+    obstacles:
+      enabled: true
+      name_prefix: "e1_barrier"
+      x_world: [5.0, 5.0, 5.0, 5.0]
+      y_world: [-0.525, 0.225, 0.975, 1.725]
+      size: [0.4, 0.75, 2.0]
+      trigger: "on_leg"
+      trigger_leg: 0
+      trigger_distance: 0.6

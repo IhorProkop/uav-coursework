@@ -1,0 +1,176 @@
+/**:
+  ros__parameters:
+    use_sim_time: true
+    scenario: "t2_route"
+    experiment:
+      studied_parameter: "waypoint_tolerance"
+      parameter_value: "0.20"
+      expected_outcome: "mission_success"
+    frames:
+      map: "map"
+      body: "base_link"
+      world: "odom"
+      autopilot_command: "map"
+    topics:
+      mission_state: "/mission/state"
+      mission_goal: "/mission/goal"
+      mission_route: "/mission/route"
+      mission_events: "/mission/events"
+      waypoint_results: "/mission/waypoint_result"
+      planned_path: "/planner/path"
+      plan_info: "/planner/plan_info"
+      planner_status: "/planner/status"
+      replan_request: "/planner/replan_request"
+      planning_grid: "/planner/planning_grid"
+      follower_status: "/follower/status"
+      safety_status: "/safety/status"
+      map: "/map"
+      scan: "/scan"
+      odometry: "/odometry"
+      autopilot_status: "/ap/v1/status"
+      autopilot_pose: "/ap/v1/pose/filtered"
+      velocity_command: "/ap/v1/cmd_vel"
+    services:
+      prearm_check: "/ap/v1/prearm_check"
+      mode_switch: "/ap/v1/mode_switch"
+      arm_motors: "/ap/v1/arm_motors"
+      takeoff: "/ap/v1/experimental/takeoff"
+    route:
+      code: "R03"
+      offsets_x: [4.6, 7.0, 8.2, 6.4, 4.6]
+      offsets_y: [1.4, 0.5, -0.1, -1.4, -0.4]
+    mission:
+      fly: true
+      waypoint_tolerance: 0.20
+      flight_altitude: 1.5
+      takeoff_altitude_ratio: 0.9
+      stabilize_duration: 2.0
+      hold_duration: 2.0
+      max_reapproach_attempts: 1
+      control_period: 0.1
+      finish_linger: 2.0
+    planning:
+      algorithm: "astar"
+      heuristic: "manhattan"
+      connectivity: 4
+      heuristic_weight: 1.0
+      safety_margin: 0.6
+      smoothing: "until_stable"
+      unknown_cost_factor: 3.0
+      allow_unknown: true
+      start_escape_distance: 0.8
+      tracking_allowance: 0.1
+    safety:
+      stop_distance: 0.45
+      critical_distance: 0.3
+    motion:
+      speed_limit: 0.6
+      min_speed: 0.1
+      approach_gain: 0.8
+      corner_speed: 0.3
+      corner_gain: 0.8
+      max_acceleration: 0.6
+      lookahead_distance: 0.5
+      corner_lookahead_distance: 0.15
+      search_window: 1.5
+      control_period: 0.05
+
+mission_manager:
+  ros__parameters:
+    autopilot:
+      guided_mode: 4
+      land_mode: 9
+    service:
+      max_attempts: 3
+      retry_period: 2.0
+    timeouts:
+      readiness: 120.0
+      data_age: 2.0
+      prearm: 120.0
+      service_call: 10.0
+      takeoff: 40.0
+      path_wait: 20.0
+      leg: 120.0
+      replan: 15.0
+      mission: 900.0
+      landing: 60.0
+      disarm_grace: 2.0
+      safety_status: 2.0
+      stop_before_replan: 1.0
+      landed_confirmation: 1.0
+
+planner:
+  ros__parameters:
+    validation:
+      margin: 0.45
+      skip_distance: 0.3
+      off_path_distance: 0.8
+      period: 0.25
+    obstacle_layer:
+      enabled: true
+      min_hits: 3
+      max_range: 4.0
+    replan:
+      brake_duration: 1.5
+      timeout: 10.0
+      retry_period: 1.0
+    planning_grid:
+      publish_period: 1.0
+
+path_follower:
+  ros__parameters:
+    altitude:
+      gain: 0.6
+      max_vertical_speed: 0.3
+    frame_alignment:
+      enabled: true
+    timeouts:
+      pose: 1.0
+
+safety_monitor:
+  ros__parameters:
+    safety:
+      sector_half_width_deg: 30.0
+      moving_speed: 0.05
+      publish_period: 0.1
+      command_timeout: 0.5
+    timeouts:
+      odometry: 1.0
+      scan: 1.0
+      map: 5.0
+      tf: 1.0
+      autopilot_status: 3.0
+
+mission_logger:
+  ros__parameters:
+    output:
+      telemetry_period: 0.2
+      finish_delay: 1.0
+
+obstacle_injector:
+  ros__parameters:
+    obstacles:
+      enabled: false
+      name_prefix: "obstacle"
+      x_world: [0.0]
+      y_world: [0.0]
+      size: [0.4, 0.4, 2.0]
+      trigger: "at_start"
+      trigger_leg: 0
+      trigger_distance: 0.0
+      placement: "world"
+    gazebo:
+      world_name: "maze"
+      service_timeout_ms: 3000
+      retry_period: 2.0
+
+sensor_gate:
+  ros__parameters:
+    gate:
+      enabled: false
+      input_topic: "/scan"
+      output_topic: "/scan_gated"
+      message_type: "sensor_msgs/msg/LaserScan"
+      trigger: "on_leg"
+      trigger_leg: 0
+      trigger_distance: 0.0

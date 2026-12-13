@@ -1,0 +1,13 @@
+/**:
+  ros__parameters:
+    scenario: "t3_static_obstacle"
+
+obstacle_injector:
+  ros__parameters:
+    obstacles:
+      enabled: true
+      name_prefix: "t3_static"
+      x_world: [2.6]
+      y_world: [0.85]
+      size: [0.4, 0.4, 2.0]
+      trigger: "at_start"
